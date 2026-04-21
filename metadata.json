@@ -1,0 +1,6 @@
+{
+  "name": "Path of Lumina",
+  "description": "An interactive sign language learning game using MediaPipe hand tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
